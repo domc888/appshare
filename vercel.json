@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    {
+      "source": "/d/:id",
+      "destination": "/download.html"
+    }
+  ]
+}

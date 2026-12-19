@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Upload Hub</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <main class="shell">
+    <header><div class="logo">UH</div><div><h1>Upload Hub</h1><p>Upload a file. Send the link. They download it.</p></div></header>
+    <section id="drop" class="drop">
+      <input id="file" type="file" hidden>
+      <div class="dropIcon">↑</div>
+      <h2>Drop file here</h2>
+      <p>or</p>
+      <button id="choose" type="button">Choose file</button>
+      <p class="muted">No file size limit in the app. Storage space is the limit.</p>
+    </section>
+    <section id="panel" class="panel" hidden>
+      <div class="row"><strong id="name"></strong><span id="size"></span></div>
+      <div class="bar"><div id="fill"></div></div>
+      <div class="row muted"><span id="status">Ready</span><span id="percent">0%</span></div>
+      <div class="actions"><button id="upload" type="button">Upload</button><button id="cancel" class="ghost" type="button" hidden>Cancel</button></div>
+      <div id="share" class="share" hidden><input id="link" readonly><button id="copy" type="button">Copy link</button></div>
+      <p id="error" class="error"></p>
+    </section>
+  </main>
+  <script src="/app.js"></script>
+</body>
+</html>
